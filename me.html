@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Khaled's Portfolio</title>
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta
+      name="description"
+      content="A nice and minimal looking portfolio of a programmer/developer named Khaled"
+    />
+    <meta property="og:title" content="Khaled's Portfolio" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:description"
+      content="A nice and minimal looking portfolio of a programmer/developer named Khaled"
+    />
+    <meta property="og:image" content="./img/avatar-symbol.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="darkreader-lock" />
+
+    <link rel="icon" href="img/favicon.svg" sizes="any" type="image/svg+xml" />
+    <link rel="stylesheet" href="./css/main.css" />
+    <link rel="stylesheet" href="./css/main-960px.css" />
+    <link rel="stylesheet" href="./css/3rd-party/fontello-embedded.css" />
+
+    <link rel="stylesheet" href="./css/3rd-party/flexboxgrid.min.css" />
+
+    <script src="./js/main.js"></script>
+    <script src="./js/matrix-text-effect.js"></script>
+  </head>
+
+  <body>
+    <div class="background-wrapper">
+      <img
+        id="background-image-blurred"
+        src="./img/background.avif"
+        alt="background-image"
+      />
+    </div>
+    <div class="root">
+      <div class="intro-wrapper">
+        <link rel="stylesheet" href="./css/intro.css" />
+        <p id="introWelcomeTitle">Hello there!</p>
+        <span>
+          <p id="introWelcomeSubtitle">Welcome to my portfolio.</p>
+          <span id="introCursor" style="opacity: 0">▉</span>
+        </span>
+        <p id="introDescription">
+          I'm a Senior Software Engineer at
+          <a style="color: white" href="https://gotipath.com/">GotiPath</a>,
+          where I build and maintain OTT aggregation platforms used by services
+          like Bioscope+, Chorki, and DeeptoPlay. I work across scalable backend
+          systems, Flutter-based mobile apps, Linux environments, and DevOps,
+          with a focus on delivering reliable, effective software.
+        </p>
+        <script defer src="./js/typewriter-intro.js"></script>
+        <div class="intro-cards-wrapper">
+          <div id="intro-top">
+            <div class="profile-wrapper">
+              <img
+                alt="Profile picture"
+                id="introProfilePic"
+                src="./img/avatar.png"
+              />
+              <p id="introFullName" data-value="Khaled Ahmed">Khaled Ahmed</p>
+              <script>
+                displayInMatrixEffect(document.getElementById("introFullName"));
+                document.getElementById("introFullName").onmouseover = (
+                  event
+                ) => {
+                  displayInMatrixEffect(event.target);
+                };
+              </script>
+            </div>
+
+            <div class="socials-wrapper">
+              <p class="intro-label">Find me</p>
+              <a
+                class="icon-mail-alt intro-socialLink"
+                href="mailto:spkhalad@gmail.com"
+                onClick="javascript:window.open('mailto:mail@domain.com', 'mail');event.preventDefault()"
+                target="_blank"
+                >Email</a
+              >
+              <a
+                class="icon-whatsapp intro-socialLink"
+                href="https://api.whatsapp.com/send/?phone=%252B8801941010197"
+                target="_blank"
+                >WhatsApp</a
+              >
+              <a
+                class="icon-linkedin-squared intro-socialLink"
+                href="https://www.linkedin.com/in/khaled0/"
+                target="_blank"
+                >Linkedin</a
+              >
+              <a
+                class="icon-github-circled intro-socialLink"
+                href="https://github.com/khaled-0/"
+                target="_blank"
+                >GitHub</a
+              >
+            </div>
+          </div>
+
+          <div class="intro-tech-stack-wrapper">
+            <div class="intro-tech-languages">
+              <p class="intro-label">I've worked with these (+more)</p>
+              <div class="intro-programming-lang-grid row">
+                <img
+                  src="https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white"
+                  alt="Flutter"
+                />
+                <img
+                  src="https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white"
+                  alt="Dart"
+                />
+                <img
+                  src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white"
+                  alt="Java"
+                />
+                <img
+                  src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"
+                  alt="Python"
+                />
+                <img
+                  src="https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white"
+                  alt="Go"
+                />
+                <img
+                  src="https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white"
+                  alt="Kotlin"
+                />
+
+                <img
+                  src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white"
+                  alt="TypeScript"
+                />
+                <img
+                  src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"
+                  alt="HTML5"
+                />
+                <img
+                  src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"
+                  alt="CSS3"
+                />
+                <img
+                  src="https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white"
+                  alt="Bash Script"
+                />
+
+                <img
+                  src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white"
+                  alt="AWS"
+                />
+                <img
+                  src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white"
+                  alt="Cloudflare"
+                />
+                <img
+                  src="https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase"
+                  alt="Firebase"
+                />
+                <img
+                  src="https://img.shields.io/badge/sveltekit-%23ff3e00.svg?style=for-the-badge&logo=svelte&logoColor=white"
+                  alt="SvelteKit"
+                />
+
+                <img
+                  src="https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white"
+                  alt="Nginx"
+                />
+                <img
+                  src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white"
+                  alt="MongoDB"
+                />
+                <img
+                  src="https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white"
+                  alt="SQLite"
+                />
+                <img
+                  src="https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white"
+                  alt="Redis"
+                />
+                <img
+                  src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white"
+                  alt="Postgres"
+                />
+
+                <img
+                  src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white"
+                  alt="Git"
+                />
+                <img
+                  src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white"
+                  alt="Docker"
+                />
+                <img
+                  src="https://shields.io/badge/FFmpeg-%23171717.svg?logo=ffmpeg&style=for-the-badge&labelColor=171717&logoColor=5cb85c"
+                  alt="FFmpeg"
+                />
+
+                <img
+                  src="https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white"
+                  alt="Steam"
+                />
+                <img
+                  src="https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white"
+                  alt="Arduino"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- <div class="intro-about-me-wrapper cv-linktree-holder">
+            <a
+              href="https://drive.google.com/file/d/1wLsNqvt1hwXIa58G5QThZVprwOLYUssQ/view"
+              target="_blank"
+              class="intro-programming-lang-item cv-linktree-item"
+            >
+              <img
+                alt="Resume"
+                src="./img/icons/curriculum-vitae-svgrepo-com.svg"
+              />
+              <span>View My Resume</span>
+              <i class="icon-link-ext"></i>
+            </a>
+            <a
+              href="https://linktr.ee/khaled.0"
+              target="_blank"
+              class="intro-programming-lang-item cv-linktree-item"
+            >
+              <img alt="Linktree" src="./img/icons/linktree-svgrepo-com.svg" />
+              <span>Linktree</span>
+              <i class="icon-link-ext"></i>
+            </a>
+          </div> -->
+
+          <div class="intro-about-me-wrapper">
+            <p class="intro-label">About me</p>
+            <div class="intro-about-me-items-holder row">
+              <div class="intro-about-me-card-item">
+                <p label>Gender:</p>
+                <i class="icon-male"></i>
+                <span value>Male</span>
+              </div>
+              <div class="intro-about-me-card-item">
+                <p label>Birth:</p>
+                <i class="icon-birthday"></i>
+                <span value>May 5th</span>
+              </div>
+              <div class="intro-about-me-card-item">
+                <p label>Country:</p>
+                <i class="icon-globe"></i>
+                <span value>Bangladesh</span>
+              </div>
+              <div class="intro-about-me-card-item">
+                <p label>Languages:</p>
+                <i class="icon-language"></i>
+                <span value>English, Bangla, Hindi</span>
+              </div>
+            </div>
+
+            <div class="intro-about-me-items-holder row">
+              <div class="intro-about-me-card-item">
+                <p label>Education:</p>
+                <i class="icon-graduation-cap"></i>
+                <span value>Undergrad B.S.c in CSE</span>
+              </div>
+              <div class="intro-about-me-card-item">
+                <p label>Hobbies:</p>
+                <i class="icon-steam"></i>
+                <span value>Games, Anime, FOSS</span>
+              </div>
+              <div class="intro-about-me-card-item">
+                <p label>Goals:</p>
+                <i class="icon-bullseye"></i>
+                <span value>Get rich</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="content-wrapper">
+        <link rel="stylesheet" href="./css/content.css" />
+
+        <!-- EXPERIENCE SECTION -->
+        <div class="experience-wrapper">
+          <p class="content-label">Experience</p>
+
+          <div
+            class="experience-items-container"
+            style="justify-content: center"
+          >
+            <div class="experience-card">
+              <div class="experience-card-left">
+                <img
+                  src="./img/companies/gotipath.png"
+                  alt="company"
+                  class="experience-company-logo"
+                />
+              </div>
+
+              <div class="experience-card-right">
+                <span class="experience-title">
+                  Senior Software Engineer
+                  <span class="experience-company"> @ GotiPath</span>
+                </span>
+
+                <span class="experience-duration">2025 — Present</span>
+
+                <p class="experience-description">
+                  Building world class OTT / Content Aggregator. Serving brands
+                  like
+                  <a target="_blank" href="https://chorki.com/">
+                    <img
+                      class="experience-project-badge"
+                      src="./img/external/chorki.png"
+                      title="Chorki"
+                      alt="Chorki" /></a
+                  >,
+                  <a target="_blank" href="https://bioscopeplus.com/">
+                    <img
+                      title="Bioscope+"
+                      class="experience-project-badge"
+                      src="./img/external/bioscope.png"
+                      alt="Bioscope+"
+                  /></a>
+                  , DeeptoPlay and many more. Enabling seamless video streaming
+                  with scalable CDN infrastructure and advanced content delivery
+                  technology.
+                </p>
+
+                <div class="experience-tech row">
+                  <span class="tech-badge">Flutter</span>
+                  <span class="tech-badge">Golang</span>
+                  <span class="tech-badge">FFmpeg</span>
+                  <span class="tech-badge">CDN</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="experience-items-container"
+            style="justify-content: center"
+          >
+            <div class="experience-card">
+              <div class="experience-card-left">
+                <img
+                  src="./img/companies/amrserver.png"
+                  alt="company"
+                  class="experience-company-logo"
+                />
+              </div>
+
+              <div class="experience-card-right">
+                <span class="experience-title">
+                  Mobile Application Lead
+                  <span class="experience-company"> @ AMRServer Inc.</span>
+                </span>
+
+                <span class="experience-duration">2022 — 2024</span>
+
+                <p class="experience-description">
+                  Leading development of scalable backend systems and automation
+                  tools, improving real-time USSD processing performance and
+                  reliability. Contributed to Flutter app ecosystem, CI/CD
+                  automation, and cloud infrastructure.
+                </p>
+
+                <div class="experience-tech row">
+                  <span class="tech-badge">Flutter</span>
+                  <span class="tech-badge">Node.js</span>
+                  <span class="tech-badge">MongoDB</span>
+                  <span class="tech-badge">Nginx</span>
+                  <span class="tech-badge">Linux</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="content-label">Some of my projects</p>
+
+        <div
+          class="worked-projects-container row"
+          style="justify-content: center"
+        >
+          <a
+            target="_blank"
+            href="https://khaled-0.github.io/Syncara"
+            class="project-item"
+          >
+            <img
+              alt="Syncara"
+              class="project-item-banner"
+              src="./img/project-banners/tubesync.png"
+            />
+            <div class="project-item-text-holder">
+              <span class="project-item-title"
+                >Syncara<span class="project-item-badge">❤️‍🔥 HOT </span></span
+              >
+              <span class="project-item-description"
+                >An offline first youtube music streaming app.
+              </span>
+            </div>
+          </a>
+
+          <a
+            class="project-item"
+            target="_blank"
+            href="https://github.com/khaled-0/LeanStream"
+          >
+            <img
+              alt="LeanStream Logo"
+              class="project-item-banner"
+              src="https://raw.githubusercontent.com/khaled-0/LeanStream/main/play_hi_res_512.png"
+            />
+            <div class="project-item-text-holder">
+              <span class="project-item-title">LeanStream</span>
+              <span class="project-item-description">
+                Easy M3U8 Playback for Android TV
+              </span>
+            </div>
+          </a>
+
+          <a class="project-item" target="_blank" href="https://khaled-0.github.io/Word-Matching-Game">
+            <img
+              alt="Word Matching Game Screenshot"
+              class="project-item-banner"
+              src="./img/project-banners/words.fr.png"
+            />
+            <div class="project-item-text-holder">
+              <span class="project-item-title">Word Matching Game</span>
+              <span class="project-item-description">
+                An intresting game we used to play
+              </span>
+            </div>
+          </a>
+
+          <a
+            class="project-item"
+            target="_blank"
+            href="https://github.com/Sketchware-Pro/Sketchware-Pro"
+          >
+            <img
+              alt="Sketchware Pro"
+              class="project-item-banner"
+              src="./img/project-banners/Sketchware-Pro.webp"
+            />
+            <div class="project-item-text-holder">
+              <span class="project-item-title"
+                >Sketchware Pro<span class="project-item-badge">
+                  FOSS
+                </span></span
+              >
+              <span class="project-item-description"
+                >Create native Android apps on your phone.</span
+              >
+            </div>
+          </a>
+
+          <a
+            target="_blank"
+            href="https://extensions.gnome.org/extension/5982/cloudflare-warp-toggle/"
+            class="project-item"
+          >
+            <img
+              alt="Untitled Chatting App"
+              class="project-item-banner"
+              src="./img/project-banners/cloudflare-warp-toggle.png"
+            />
+            <div class="project-item-text-holder">
+              <span class="project-item-title">Cloudflare Warp Toggle</span>
+              <span class="project-item-description"
+                >Toggle Cloudflare Warp in GNOME Quick Access Panel. GNOME is a
+                very popular Linux desktop enviroment
+              </span>
+            </div>
+          </a>
+
+          <a
+            href="javascript:void(0)"
+            onclick="javascript:window.alert('You are already on my portfolio! 😶😶')"
+            class="project-item"
+          >
+            <img
+              alt="My Portfolio"
+              class="project-item-banner"
+              src="./img/background.avif"
+            />
+            <div class="project-item-text-holder">
+              <span class="project-item-title">My Portfolio</span>
+              <span class="project-item-description">
+                Yes it counts as well.</span
+              >
+            </div>
+          </a>
+        </div>
+
+        <div style="margin-top: 8px" class="github-data-container">
+          <picture>
+            <source
+              media="(prefers-color-scheme: dark)"
+              srcset="
+                https://raw.githubusercontent.com/khaled-0/khaled-0/automation/github-contribution-grid-snake-dark.svg
+              "
+            />
+            <source
+              media="(prefers-color-scheme: light)"
+              srcset="
+                https://raw.githubusercontent.com/khaled-0/khaled-0/automation/github-contribution-grid-snake.svg
+              "
+            />
+            <img
+              alt="github-snake"
+              src="https://raw.githubusercontent.com/khaled-0/khaled-0/automation/github-contribution-grid-snake.svg"
+            />
+          </picture>
+        </div>
+      </div>
+    </div>
+  </body>
+
+  <script src="https://cdn.jsdelivr.net/github-cards/latest/widget.js"></script>
+</html>
