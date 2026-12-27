@@ -1,12 +1,36 @@
 # 💫 About Me:
 
-💼 I'm a professional Flutter & (Anything that peeks my intrest) Developer<br>🧑‍💻 Buinding world class OTT @ [GotiPath](https://gotipath.com)<br>❤️ Love Open Source<br>🌐 Comfortable speaking English, Bengali and Hindi<br>🎓 Still an undergrad doing B.Sc in computer science<br>📍 From Bangladesh
+💼 Senior Software Engineer at [GotiPath](https://gotipath.com/) — Flutter, Go and video streaming.<br>
+🧑‍💻 I also build anything that piques my interest.<br>
+❤️ Love Open Source<br>
+🌐 English, Bangla and Hindi<br>
+🎓 Computer Science & Engineering at Uttara University<br>
+📍 From Bangladesh<br>
+Goals: Get rich.
 
-💻 Portfolio: https://khaled.is-a.dev
+💻 Portfolio: https://khaled.is-a.dev/ · Terminal: `curl https://khaled.is-a.dev/`
+
+<!--
+Updating the portfolio (hidden here because this is also my GitHub profile):
+
+- Browser: edit me.html. For a milestone, copy the RustFS <li> to the top of
+  .timeline. Update the date (datetime and visible month), title, link and text.
+- Featured project: copy the ConvoPin <article> inside .features. Replace the
+  screenshot, alt text, title, description and links. Keep details.reveal for
+  hover/tap, or use a plain link for one destination. No JS edits needed.
+- Put public screenshots in img/project-banners/. Everything under img/, fonts/,
+  css/ and js/ ships automatically. Keep private files outside those folders.
+- Terminal: optional, curated separately. Duplicate a whole project line in
+  index.html under SHIPPED STUFF. Change just the URL, name and description.
+  Preserve the first line, escape sequences and CRLF. Never format this file.
+- Preview: sh build.sh && python3 -m http.server 8000 --bind 127.0.0.1 --directory _site
+  Open http://127.0.0.1:8000/ and run curl http://127.0.0.1:8000/ in another terminal.
+  Rerun sh build.sh after changes. Pages stages the same files on pushes to main.
+-->
 
 ## 🌐 Socials:
 
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/khaled.0) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/khaled0) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/khaled_is) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/16867144) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@@khaled-0)
+[GitHub](https://github.com/khaled-0) · [LinkedIn](https://www.linkedin.com/in/khaled0/) · [Email](mailto:spkhalad@gmail.com) · [Reddit](https://reddit.com/user/khaled_is) · [Stack Overflow](https://stackoverflow.com/users/16867144)
 
 ## 💻 I've worked with these (+more):
 

@@ -1,0 +1,2 @@
+# Preserve the terminal portfolio's literal control bytes and CRLF line endings.
+/index.html -text whitespace=cr-at-eol

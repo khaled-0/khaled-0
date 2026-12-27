@@ -1,1 +1,3 @@
 *.min.*
+/index.html
+/_site/
